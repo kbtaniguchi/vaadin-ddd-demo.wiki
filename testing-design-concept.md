@@ -2,6 +2,7 @@
 
 ### summary
 
+End to End Scenario testing.
 ![UITesting](https://github.com/bububu10/vaadin-ddd-demo/blob/master/doc/UITesting.png)
 
 ### used libraries & tools:
