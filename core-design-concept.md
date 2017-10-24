@@ -13,4 +13,4 @@
   * using for 2 purposes:
     * define ValueObject's getter/setter and no args constructor which Vaadin's com.vaadin.data.Binder#bind() require
     * define Aggregation's no args constructor which MyBatis's ResultMap require
-  * so our implementations don't depend on methods created by Lombok. these methods are only used by Framework.
+  * so our domain logic don't depend on methods created by Lombok. these methods are only used by Framework.
